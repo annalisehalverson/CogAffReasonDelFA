@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Ignore raw data files
+factor_df_standard.csv
+glm_df.csv
+glm_df_pdi_psy.csv
+
+# Ignore analysis script not meant for publication
+for-github.R
